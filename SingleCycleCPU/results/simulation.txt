@@ -1,0 +1,20 @@
+P3_MODULES_PASS checks=158
+CPU_TEST_PASS P4 checks=49 executed=34
+CPU_TEST_PASS case=ascending steps=98
+CPU_TEST_PASS case=descending steps=108
+CPU_TEST_PASS case=duplicates steps=104
+CPU_TEST_PASS case=equal steps=98
+CPU_TEST_PASS case=extremes steps=102
+CPU_TEST_PASS case=instruction steps=34
+CPU_TEST_PASS case=random steps=103
+CPU_TEST_PASS case=reference steps=104
+CPU_TEST_PASS case=signed steps=103
+RARS_TRACE_PASS random steps=103 static=18 done=00400044
+RARS_TRACE_PASS ascending steps=98 static=18 done=00400044
+RARS_TRACE_PASS descending steps=108 static=18 done=00400044
+RARS_TRACE_PASS duplicates steps=104 static=18 done=00400044
+RARS_TRACE_PASS equal steps=98 static=18 done=00400044
+RARS_TRACE_PASS signed steps=103 static=18 done=00400044
+RARS_TRACE_PASS extremes steps=102 static=18 done=00400044
+RARS_TRACE_PASS reference steps=104 static=18 done=00400044
+RARS_TRACE_PASS instruction steps=34 static=29 done=00400070

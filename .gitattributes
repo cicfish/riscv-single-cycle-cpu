@@ -1,0 +1,9 @@
+* text=auto
+*.pdf binary
+*.vcd -text
+*.xpr -text
+*.wcfg -text
+*.csv -text
+*.txt -text
+*.asm -text
+*.v -text

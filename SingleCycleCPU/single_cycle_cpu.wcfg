@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_cpu_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_cpu" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+   </zoom_setting>
+   <column_width_setting>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/tb_cpu/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/inst" type="array">
+      <obj_property name="ElementShortName">inst[31:0]</obj_property>
+      <obj_property name="ObjectShortName">inst[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/npc" type="array">
+      <obj_property name="ElementShortName">npc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">npc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/rv1" type="array">
+      <obj_property name="ElementShortName">rv1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rv1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/rv2" type="array">
+      <obj_property name="ElementShortName">rv2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rv2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/imm" type="array">
+      <obj_property name="ElementShortName">imm[31:0]</obj_property>
+      <obj_property name="ObjectShortName">imm[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/alu_result" type="array">
+      <obj_property name="ElementShortName">alu_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/wb" type="array">
+      <obj_property name="ElementShortName">wb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wb[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/ma" type="array">
+      <obj_property name="ElementShortName">ma[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ma[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/md" type="array">
+      <obj_property name="ElementShortName">md[31:0]</obj_property>
+      <obj_property name="ObjectShortName">md[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/branch_taken" type="logic">
+      <obj_property name="ElementShortName">branch_taken</obj_property>
+      <obj_property name="ObjectShortName">branch_taken</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/rw" type="logic">
+      <obj_property name="ElementShortName">rw</obj_property>
+      <obj_property name="ObjectShortName">rw</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/mw" type="logic">
+      <obj_property name="ElementShortName">mw</obj_property>
+      <obj_property name="ObjectShortName">mw</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/mr" type="logic">
+      <obj_property name="ElementShortName">mr</obj_property>
+      <obj_property name="ObjectShortName">mr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/fault" type="logic">
+      <obj_property name="ElementShortName">fault</obj_property>
+      <obj_property name="ObjectShortName">fault</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/rd" type="array">
+      <obj_property name="ElementShortName">rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cpu/fc" type="array">
+      <obj_property name="ElementShortName">fc[2:0]</obj_property>
+      <obj_property name="ObjectShortName">fc[2:0]</obj_property>
+   </wvobject>
+   </wave_config>

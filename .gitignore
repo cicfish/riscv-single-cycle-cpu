@@ -1,0 +1,19 @@
+# Vivado
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.wdb
+*.str
+*.xpr.backup*
+xsim.dir/
+# Local simulation output
+*_cpu_trace.csv
+*_cpu_memory.hex
+*_cpu_summary.txt
+*.zip

@@ -1,0 +1,9 @@
+random
+
+Set the first line to one case name, then restart simulation.
+Sort: random ascending descending duplicates equal signed extremes reference
+Instruction test: instruction
+Vivado 2019.2: open single_cycle_cpu.xpr and run Behavioral Simulation.
+sim_1: tb_cpu   sim_modules: tb_modules   sim_directed: tb_cpu_directed
+text.txt = sort5.asm (hex), test_binary.txt = instruction_test.asm (binary)
+data.txt = default 256 words followed by eight sets of five input words.
